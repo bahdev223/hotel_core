@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: hotel_core
+Version: 0.1.0
+Summary: Noyau métier hôtelier indépendant
+Author: Toi
+Requires-Python: >=3.10
+Dynamic: author
+Dynamic: requires-python
+Dynamic: summary
